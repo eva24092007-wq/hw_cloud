@@ -7,16 +7,27 @@
 ## Выполненные шаги
 
 1. Зарегистририровалась в Yandex Cloud.
+
 2. Вошла в консоль управления.
-   ![](sign_up.png) 
-4. Создала собственную виртуальную сеть `ipr-hw4-network`.
-   ![](network.png) 
-6. Cоздала в ней подсеть `ipr-hw4-subnetwork`.
+
+   ![](sign_up.png)
+
+3. Создала собственную виртуальную сеть `ipr-hw4-network`.
+   
+   ![](network.png)
+   
+4. Cоздала в ней подсеть `ipr-hw4-subnetwork`.
+   
    ![](subnet1.png)
+   
    ![](subnet2.png)
-8. Создала Linux-ВМ и подключила ее к созданной подсети.
-9. Подключилась к ВМ по SSH в Cloud Shell.
-10. Выполнила команды `hostname` и `ip -brief address`.
+   
+5. Создала Linux-ВМ и подключила ее к созданной подсети.
+   
+6. Подключилась к ВМ по SSH в Cloud Shell.
+   
+7. Выполнила команды `hostname` и `ip -brief address`.
+   
     ![](vm.png) 
 
 ## Параметры ВМ
