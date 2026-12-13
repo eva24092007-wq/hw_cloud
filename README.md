@@ -1,21 +1,23 @@
 # hw_cloud
 
 **ФИО:** Хомколова Ева Викторовна
+
 **Ожидаемое количество баллов:** 6
 
 ## Выполненные шаги
 
 1. Зарегистририровалась в Yandex Cloud.
 2. Вошла в консоль управления.
-   ![](./screenshots/network_subnet.png) 
+   ![](sign_up.png) 
 4. Создала собственную виртуальную сеть `ipr-hw4-network`.
-   ![](./screenshots/network_subnet.png) 
+   ![](network.png) 
 6. Cоздала в ней подсеть `ipr-hw4-subnetwork`.
-   ![](./screenshots/network_subnet.png) 
+   ![](subnet1.png)
+   ![](subnet2.png)
 8. Создала Linux-ВМ и подключила ее к созданной подсети.
 9. Подключилась к ВМ по SSH в Cloud Shell.
 10. Выполнила команды `hostname` и `ip -brief address`.
-    ![](./screenshots/network_subnet.png) 
+    ![](vm.png) 
 
 ## Параметры ВМ
 
